@@ -24,16 +24,16 @@ Si se implementara, únicamente habría que modificar la clase Biblioteca.java q
 Las clases de la vista y los controladores no sufrirían ningún cambio, ya que ellos siguen interactuando con los métodos del 
 modelo como agregar(), eliminar(), getLibros() sin importarles de dónde salen o cómo se guardan esos datos. 
 
--Capturas de pantalla
-    -Ventana principal con filtro aplicado.
-    ![Ventana con filtro](capturas/filtro.png)
+## Capturas de pantalla
 
-    - Menú contextual abierto sobre un libro prestado.
-    ![Menú contextual](capturas/contextual.png)
+**Ventana principal con filtro aplicado:**
+![Ventana con filtro](capturas/filtro.png)
 
-    -Diálogo de nuevo libro con aviso de error:
-    ![Diálogo error](capturas/error.png)
+**Menú contextual abierto sobre un libro prestado:**
+![Menú contextual](capturas/contextual.png)
 
+**Diálogo de nuevo libro con aviso de error:**
+![Diálogo error](capturas/error.png)
 
 
 -Eventos
