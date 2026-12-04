@@ -201,6 +201,11 @@ public class CafeteriaApp extends Application {
             }
         });
         btnAnadir.setOnMouseExited(e -> lblEstado.setText("Listo para añadir."));
+        btnAnadir.setOnKeyPressed(event -> {
+        if(event.getCode()== javafx.scene.input.KeyCode.ENTER){
+            anadirLinea();
+        }
+        });
         
         //Tecla suprimir en el listView
         lvPedido.setOnKeyPressed(event -> {
